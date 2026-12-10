@@ -1,14 +1,16 @@
 ---
-title: mail-mcp-readonly
+title: mail-mcp
 ---
 
-# mail-mcp-readonly
+# mail-mcp
 
-mail-mcp-readonly is a personal tool. It lets the owner's own AI assistant read the owner's own Gmail accounts, on the owner's own computer.
+mail-mcp is a personal tool. It lets the owner's own AI assistant read the owner's own Gmail accounts, and tidy one of them, on the owner's own computer.
 
 ## What it does
 
-- Reads mail, with read-only access (the Gmail `gmail.readonly` permission). It cannot send, delete, label or change anything in a mailbox.
+- Reads mail: searches and reads messages, threads, labels and existing drafts.
+- Write access is switched on one account at a time; at present it is on for one account. There it can add and remove labels, create labels, archive, star, mark as read, and move messages to Trash. Each change can be undone.
+- It never sends mail and never deletes anything permanently; it has no way to do either. It does not create drafts.
 - Runs only on the owner's computer. There is no hosted service, no website login and no public sign-up.
 - Is used only with Google accounts that belong to the owner.
 
